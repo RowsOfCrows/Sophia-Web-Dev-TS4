@@ -1,0 +1,167 @@
+:root {
+    --cream: #FDF6EC;
+    --brown: #4A2C17;
+    --orange: #C97B2D;
+    --beige: #EADBC8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    text-align: center;
+}
+
+html {
+    background-color: var(--cream);
+}
+
+
+body {
+    color: var(--brown);
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+    color: var(--brown);
+}
+
+h2 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    color: var(--orange);
+}
+
+p {
+    margin: 0 auto 0.75rem;
+    max-width: 60ch;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--beige);
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    margin-top: 2rem;
+    padding: 1rem 0 2rem;
+    border-top: 2px solid var(--beige);
+    display: flex;
+    justify-content: center;
+}
+
+
+nav a {
+    color: var(--brown);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--orange);
+}
+
+nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style: none;
+    text-align: center;
+}
+
+
+section {
+    padding: 1rem;
+    border-radius: 3px;
+}
+
+section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0.5rem auto 0;
+    border-radius: 6px;
+}
+
+video {
+    display: block;
+    margin: 0.5rem auto 0;
+    max-width: 100%;
+    height: auto;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (min-width: 700px) {
+    nav ul {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+}
+
+button {
+    background-color: var(--orange);
+    color: var(--cream);
+    padding: 0.7rem 1.6rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    box-shadow: 0 2px 4px rgba(74, 44, 23, 0.15);
+}
+
+button:hover,
+button:focus-visible {
+    background-color: var(--brown);
+}
+
+
+#next-button {
+    margin: 1rem;
+}
+
+#random-product {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+#product-catagory {
+    font-size: .8rem;
+}
+
+#display-clicked-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+
+/* error message css from 4.3.2 */
+.error-message {
+    color: red;
+    font-size: 0.875rem;
+    display: block;
+    margin-top: 2px;
+}
+
+.input-error {
+    border-color: red;
+    outline: 1px solid red;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
