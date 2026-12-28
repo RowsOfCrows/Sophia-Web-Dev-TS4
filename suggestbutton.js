@@ -1,13 +1,13 @@
 document.addEventListener("DOMContentLoaded", function () {
     const products = [
-        { name: "Sourdough", category: "Catagory: Bread" },
-        { name: "Whole Wheat", category: "Catagory: Bread" },
-        { name: "Rye Bread", category: "Catagory: Bread" },
-        { name: "Croissant", category: "Catagory: Pastery" },
-        { name: "Cinnamon Roll", category: "Catagory: Pastery" },
-        { name: "Strudel", category: "Catagory: Pastery" },
-        { name: "Chocolate Cake Slice", category: "Catagory: Cake" },
-        { name: "Carrot Cake Slice", category: "Catagory: Cake" },
+        { name: "Sourdough", category: "Category: Bread" },
+        { name: "Whole Wheat", category: "Category: Bread" },
+        { name: "Rye Bread", category: "Category: Bread" },
+        { name: "Croissant", category: "Category: Pastery" },
+        { name: "Cinnamon Roll", category: "Category: Pastery" },
+        { name: "Strudel", category: "Category: Pastery" },
+        { name: "Chocolate Cake Slice", category: "Category: Cake" },
+        { name: "Carrot Cake Slice", category: "Category: Cake" },
     ];
 
     const happymessages = [
@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     let currentItem = -1;
     const output = document.getElementById("random-product");
-    const outputcatagory = document.getElementById("product-catagory");
+    const outputcategory = document.getElementById("product-category");
     const outputhappymessage = document.getElementById("happy-message");
 
     function getRandomIndex(array) {
@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function displayNewItem() {
         output.textContent = products[currentItem].name;
-        outputcatagory.textContent = products[currentItem].category;
+        outputcategory.textContent = products[currentItem].category;
         outputhappymessage.textContent = happymessages[getRandomIndex(happymessages)].message;
     }
 
